@@ -14,8 +14,8 @@
   * Wireless Signal Transmission 
 * Software
   * Overview
-   * Background Separation
-   * Object Detection
-   * Object Tracking
-   * Limits
+    * Background Separation
+    * Object Detection
+    * Object Tracking
+    * Limits
  * Modules
