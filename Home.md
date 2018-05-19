@@ -1,5 +1,6 @@
 # Table of Contents (Planned chapters...)
 * Overview
+  * Partlist
   * Raspberry Pi
   * Camera
   * Tracking Software
@@ -19,7 +20,30 @@
     * Object Tracking
     * Limits
   * Modules
-# Overview
+
+# Overview 
+## Partlist Raspberry
+| Pos | Count | Part 
+|---|---|--------------------------------
+| 1 | 1 | Raspberry Pi 3 B
+| 2 | 1 | Cooling Kit (passive) 
+| 3 | 1 | PiCamera (Waveshare model 'G' with fisheye lens) 
+| 4 | 1 | micro SDHC card (U1 10MB/s)
+| 5 | 1 | _HDMI cable (debugging)_
+| 6 | 1 | _USB Keyboard (debugging)_
+| 7 | 1 | _USB Mouse (debugging)_
+| 8 | 1 | _HDMI Monitor (debugging)_
+
+## Partlist Power Supply
+| Pos | Count | Part 
+|---|---|--------------------------------
+| 1 | 3 | Panasonic NCR18650B 3400mAh (or similar) 
+| 2 | 1 | StepDown Converter 5V, 2.5A 
+| 3 |  | plugs, screws, nuts
+
+We are working on a device which has a power and a wireless low latency switch device intergrated. (Stay tuned)
+  
+
 ## Raspbery Pi
 You need a Raspberry Pi 3 Module B or Module B+  
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
