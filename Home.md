@@ -1,10 +1,10 @@
 # Table of Contents (Planned chapters...)
 * Overview
-  * [Partlist](#Partlist Raspberry)
-  * [Raspberry Pi](#Raspberry Pi)
+  * [Partlist](#Partlist-Raspberry)
+  * [Raspberry Pi](#Raspberry-Pi)
   * [Camera](#Camera)
-  * [Tracking Software](#Tracking Software)
-  * [Web Interface](#Web Interface)
+  * [Tracking Software](#Tracking-Software)
+  * [Web Interface](#Web-Interface)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
   * Antennas
@@ -22,7 +22,7 @@
   * Modules
 
 # Overview 
-## Partlist Raspberry
+## Partlist-Raspberry
 | Pos | Count | Part 
 |---|---|--------------------------------
 | 1 | 1 | Raspberry Pi 3 B
@@ -34,7 +34,7 @@
 | 7 | 1 | _USB Mouse (debugging)_
 | 8 | 1 | _HDMI Monitor (debugging)_
 
-## Partlist Power Supply
+## Partlist-Power-Supply
 | Pos | Count | Part 
 |---|---|--------------------------------
 | 1 | 3 | Panasonic NCR18650B 3400mAh (or similar) 
@@ -44,7 +44,7 @@
 We are working on a device which has a power and a wireless low latency switch device intergrated. (Stay tuned)
   
 
-## Raspberry Pi
+## Raspberry-Pi
 You need a Raspberry Pi 3 Module B or Module B+  
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
 For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply.  
@@ -60,7 +60,7 @@ Today we didn't test very much. The V1 camera with fisheye lens gave the best re
 | V2 | Waveshare Standard V2 camera 73.8° FOV | [Standard V2](https://www.waveshare.com/RPi-Camera-V2.htm)
 
  
-## Tracking Software
+## Tracking-Software
 The software is designed in modules.
 
 * runtracker: The main module initializes all other modules and runs the main loop
@@ -68,7 +68,7 @@ The software is designed in modules.
 * MotionTracker: Builds objects out of the moving areas and follows them up
 * MotionWriter: Once the tracker fires a signal this module converts frames into snapshots and writes them down into the web server area.  
 
-## Web Interface
+## Web-Interface
 The web interface has two main purposes:
 
 1. Configure the tracker via your smart phone
