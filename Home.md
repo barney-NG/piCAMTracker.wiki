@@ -1,10 +1,10 @@
 # Table of Contents (Planned chapters...)
 * Overview
-  * [Partlist](## Partlist Raspberry)
-  * [Raspberry Pi](## Raspberry Pi)
-  * [Camera](## Camera)
-  * [Tracking Software](## Tracking Software)
-  * [Web Interface](## Web Interface)
+  * [Partlist](##Partlist Raspberry)
+  * [Raspberry Pi](##Raspberry Pi)
+  * [Camera](##Camera)
+  * [Tracking Software](##Tracking Software)
+  * [Web Interface](##Web Interface)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
   * Antennas
