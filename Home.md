@@ -1,10 +1,10 @@
 # Table of Contents (Planned chapters...)
 * Overview
-  * Partlist
-  * Raspberry Pi
-  * Camera
-  * Tracking Software
-  * Web Interface
+  * [Partlist](## Partlist Raspberry)
+  * [Raspberry Pi](## Raspberry Pi)
+  * [Camera](## Camera)
+  * [Tracking Software](## Tracking Software)
+  * [Web Interface](## Web Interface)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
   * Antennas
@@ -44,7 +44,7 @@
 We are working on a device which has a power and a wireless low latency switch device intergrated. (Stay tuned)
   
 
-## Raspbery Pi
+## Raspberry Pi
 You need a Raspberry Pi 3 Module B or Module B+  
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
 For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply.  
