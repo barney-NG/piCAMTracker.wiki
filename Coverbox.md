@@ -10,6 +10,9 @@ We had the following requirements on the construction:
 * prepared for long range Wifi access
 * USB disk. (small devices only)
 
+# Download STL
+You can download the STL files [here](https://drive.google.com/open?id=1W1nMM_mA74LMYuJvMZIZN7GfVP6CikVG)
+
 # Construction
 Because today nearly everybody owns a 3D printer, we decided to use this technique to realize the cover for the Raspberry Pi and the camera.   
 Here is one of the first ideas we had for the box.
