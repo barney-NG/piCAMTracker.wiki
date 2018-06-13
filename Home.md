@@ -92,13 +92,17 @@ I will rename this page to snapshots in the next version.
 Here you can see the actual snapshot. In future you should be able to see the last 25 snapshots.
 [[/images/screen_page2.png|video]]  
 
-## Antennas
+## Physical Construction
+### Case
+see [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
+
+### Antennas
 There are two openings for antennas in the cover. One for the wireless switch and the other for an external WiFi antenna.
 Currently you cannot connect an USB WiFi interface because the cover is too small :-/
 I replaced the internal antenna following [this](https://www.dorkbotpdx.org/blog/wramsdell/external_antenna_modifications_for_the_raspberry_pi_3) description.
 50 meters is no problem with a 5dBi antenna now.
 
-## Lenses
+### Lenses
 The opening of the cover has a diameter of 46mm. All standard UV filters should fit.
 The filter is not needed for detection. It is just something to close the cover and protect the camera lens.
 Currently I make some tests with ND filters (ND4 or ND8) to enable the camera working directly against the sun.
