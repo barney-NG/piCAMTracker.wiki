@@ -1,4 +1,4 @@
-# Table of Contents (Planned chapters...)
+# Table of Contents (Under construction...)
 * Overview
   * [Partlist](#Partlist-Raspberry)
   * [Raspberry Pi](#Raspberry-Pi)
@@ -25,9 +25,9 @@
 ## Partlist-Raspberry
 | Pos | Count | Part 
 |---|---|--------------------------------
-| 1 | 1 | Raspberry Pi 3 B
+| 1 | 1 | Raspberry Pi 3 B (or B+)
 | 2 | 1 | Cooling Kit (passive) 
-| 3 | 1 | PiCamera (Waveshare model 'G' with fisheye lens) 
+| 3 | 1 | PiCamera (See [Camera](#Camera) Section) 
 | 4 | 1 | micro SDHC card (U1 10MB/s)
 | 5 | 1 | _HDMI cable (debugging)_
 | 6 | 1 | _USB Keyboard (debugging)_
@@ -39,7 +39,8 @@
 |---|---|--------------------------------
 | 1 | 3 | Panasonic NCR18650B 3400mAh (or similar) 
 | 2 | 1 | StepDown Converter 5V, 2.5A 
-| 3 |  | plugs, screws, nuts
+| 3 | 1 | Power On/Off switch 
+| 4 |  | plugs, screws, nuts
 
 We are working on a device which has a power and a wireless low latency switch device intergrated. (Stay tuned)
   
@@ -52,7 +53,7 @@ The Software is running on the Pi 2 but the parameters (resolution, f/s) have to
 ## Camera
 You need a picamera V1 or V2. (USB cameras do not work, because the Raspberry has not enough USB bandwidth)  
 As I wanted to detect model airplanes in a race I needed a huge field of view (FOV) to cover a full horizontal view. 
-Today we didn't test very much. The V1 camera with fisheye lens gave the best results so far. With 120° horizontal opening angle you can place the camera very close to the edge.
+For F3F the V1 camera with fisheye lens gave the best results so far. With 120° horizontal opening angle you can place the camera quite close to the edge. We have the first promising results from F3B testing with the V2 camera.
 
 | Vers | Model | Link 
 |---|---|--------------------------------
@@ -90,3 +91,14 @@ TODO: I have to add a vmin parameter which is already in the configuration file 
 I will rename this page to snapshots in the next version.
 Here you can see the actual snapshot. In future you should be able to see the last 25 snapshots.
 [[/images/screen_page2.png|video]]  
+
+## Antennas
+There are two openings for antennas in the cover. One for the wireless switch and the other for an external WiFi antenna.
+Currently you cannot connect an USB WiFi interface because the cover is too small :-/
+I replaced the internal antenna following [this](https://www.dorkbotpdx.org/blog/wramsdell/external_antenna_modifications_for_the_raspberry_pi_3) description.
+50 meters is no problem with a 5dBi antenna now.
+
+## Lenses
+The opening of the cover has a diameter of 46mm. All standard UV filters should fit.
+The filter is not needed for detection. It is just something to close the cover and protect the camera lens.
+Currently I make some tests with ND filters (ND4 or ND8) to enable the camera working directly against the sun.
