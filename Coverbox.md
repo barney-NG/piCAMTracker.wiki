@@ -28,7 +28,7 @@ You can download the STL files [here](https://drive.google.com/open?id=1W1nMM_mA
 | Pos | Count | Part 
 |---|---|--------------------------------
 | 1 | 12 | M2*8mm socket head screw
-| 2 | 2 | M2*20mm socket head screw
+| 2 | 2 | M2*30mm socket head screw
 | 3 | 7 | M2 nut
 | 4 | 4 | M3*6mm screw (RPI)
 | 5 | 4 | M3 nut (RPI)
