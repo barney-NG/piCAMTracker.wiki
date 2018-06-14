@@ -7,8 +7,8 @@
   * [Web Interface](#WebInterface)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
-  * [Antennas](antennas)
-  * [Lenses] (lenses)
+  * [Antennas](#antennas)
+  * [Lenses] (#lenses)
 * Electrical construction
   * Power On/Off
   * Power Supply
