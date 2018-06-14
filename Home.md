@@ -27,7 +27,7 @@
 |---|---|--------------------------------
 | 1 | 1 | Raspberry Pi 3 B (or B+)
 | 2 | 1 | Cooling Kit (passive) 
-| 3 | 1 | PiCamera (See [Camera](#Camera) Section) 
+| 3 | 1 | PiCamera (See [Camera](#camera) Section) 
 | 4 | 1 | micro SDHC card (U1 10MB/s)
 | 5 | 1 | _HDMI cable (debugging)_
 | 6 | 1 | _USB Keyboard (debugging)_
