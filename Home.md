@@ -1,5 +1,6 @@
 # Table of Contents (Under construction...)
 * Overview
+  * [Howto setup the Raspberry](#setup)
   * [Partlist](#partlist)
   * [Raspberry Pi](#raspberrypi)
   * [Camera](#camera)
@@ -21,7 +22,27 @@
     * Limits
   * Modules
 
-# Overview 
+# Overview
+## Howto Setup the Raspberry <a name="setup"></a>
+If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [https://www.raspberrypi.org/help/](help pages)
+
+### Creating the SD card
+First you need to download the zipped image from [here](https://drive.google.com/file/d/1fq3jb0tYNVIxhNmgaASyJYLsajSUOv0g/view?usp=sharing). The follow up the instructions given in the [https://www.raspberrypi.org/documentation/installation/installing-images/README.md](installation guide)
+
+### Set the WiFi Country and connect to your WiFi router
+Because I build the image here in Germany the WiFi area needs to be adapted.
+The most easiest way to do this is via the graphical interface of the Raspberry.
+Connect the HDMI monitor, the USB mouse and an USB keyboard to the Raspberry and power it on.
+Then follow the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
+
+### Set the Keyboard
+Because I build the image here in Germany the Keyboard needs to be adapted too. (It is a nice lesson to guess where all the characters are hidden on the German keyboard :)
+In the previous chapter you followed the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
+In the same _Localization_ tab you can setup your keyboard also. Stay with the 105-key model. Just change the layout according your country.  
+
+### Set Computer Name
+You don't need to change the name. If you payed attention I am quite sure you mentioned at which tab of the _Raspberry Pi Configuration_ dialogue you are able to change the computer's name. (I leave that as a lesson for you.)
+ 
 ## Partlist-Raspberry <a name="partlist"></a>
 | Pos | Count | Part 
 |---|---|--------------------------------
