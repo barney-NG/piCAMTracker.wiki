@@ -24,7 +24,7 @@
 
 # Overview
 ## Howto Setup the Raspberry <a name="setup"></a>
-If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [https://www.raspberrypi.org/help/](help pages)
+If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 ### Creating the SD card
 First you need to download the zipped image from [here](https://drive.google.com/file/d/1fq3jb0tYNVIxhNmgaASyJYLsajSUOv0g/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
