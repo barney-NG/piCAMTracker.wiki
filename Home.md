@@ -1,8 +1,8 @@
 # Table of Contents (Under construction...)
 * Overview
-  * [Howto setup the Raspberry](#setup)
   * [Partlist](#partlist)
   * [Raspberry Pi](#raspberrypi)
+    * [Howto setup the Raspberry](#setup)
   * [Camera](#camera)
   * [Tracking Software](#TrackingSoftware)
   * [Web Interface](#WebInterface)
@@ -23,26 +23,7 @@
   * Modules
 
 # Overview
-## Howto Setup the Raspberry <a name="setup"></a>
-If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
-### Creating the SD card
-First you need to download the zipped image from [here](https://drive.google.com/file/d/1fq3jb0tYNVIxhNmgaASyJYLsajSUOv0g/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
-
-### Set the WiFi Country and connect to your WiFi router
-Because I build the image here in Germany the WiFi area needs to be adapted.
-The most easiest way to do this is via the graphical interface of the Raspberry.
-Connect the HDMI monitor, the USB mouse and an USB keyboard to the Raspberry and power it on.
-Then follow the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
-
-### Set the Keyboard
-Because I build the image here in Germany the Keyboard needs to be adapted too. (It is a nice lesson to guess where all the characters are hidden on the German keyboard :)
-In the previous chapter you followed the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
-In the same _Localization_ tab you can setup your keyboard also. Stay with the 105-key model. Just change the layout according your country.  
-
-### Set Computer Name
-You don't need to change the name. If you payed attention I am quite sure you mentioned at which tab of the _Raspberry Pi Configuration_ dialogue you are able to change the computer's name. (I leave that as a lesson for you.)
- 
 ## Partlist-Raspberry <a name="partlist"></a>
 | Pos | Count | Part 
 |---|---|--------------------------------
@@ -71,6 +52,28 @@ You need a Raspberry Pi 3 Module B or Module B+
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
 For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply.  
 The Software is running on the Pi 2 but the parameters (resolution, f/s) have to be adapted for a stable run. 
+
+### Howto Setup the Raspberry <a name="setup"></a>
+If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
+
+#### Creating the SD card
+First you need to download the zipped image from [here](https://drive.google.com/file/d/1fq3jb0tYNVIxhNmgaASyJYLsajSUOv0g/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+
+#### Set the WiFi Country and connect to your WiFi router
+If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
+Because I build the image here in Germany the WiFi area needs to be adapted.
+The most easiest way to do this is via the graphical interface of the Raspberry.
+Connect the HDMI monitor, the USB mouse and an USB keyboard to the Raspberry and power it on.
+Then follow the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
+
+### Set the Keyboard
+Because I build the image here in Germany the Keyboard needs to be adapted too. (It is a nice lesson to guess where all the characters are hidden on the German keyboard :)
+In the previous chapter you followed the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
+In the same _Localization_ tab you can setup your keyboard also. Stay with the 105-key model. Just change the layout according your country.  
+
+#### Set Computer Name
+You don't need to change the name. If you payed attention I am quite sure you mentioned at which tab of the _Raspberry Pi Configuration_ dialogue you are able to change the computer's name. (I leave that as a lesson for you.)
+ 
 ## Camera
 You need a picamera V1 or V2. (USB cameras do not work, because the Raspberry has not enough USB bandwidth)  
 As I wanted to detect model airplanes in a race I needed a huge field of view (FOV) to cover a full horizontal view. 
@@ -81,7 +84,6 @@ For F3F the V1 camera with fisheye lens gave the best results so far. With 120°
 | V1 | Waveshare Module G with Fisheye 160° FOV | [Module G](https://www.waveshare.com/product/mini-pc/raspberry-pi/cameras/rpi-camera-g.htm?___SID=U)
 | V2 | Waveshare Standard V2 camera 73.8° FOV | [Standard V2](https://www.waveshare.com/RPi-Camera-V2.htm)
 
- 
 ## Tracking-Software <a name="TrackingSoftware"></a>
 The software is designed in modules.
 
