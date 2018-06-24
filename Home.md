@@ -23,6 +23,8 @@
   * Modules
 
 # Overview
+Once the camera detects a crossing object a 200ms positive signal is emitted on GPIO 19. (greenLED in the config file)
+
 
 ## Partlist-Raspberry <a name="partlist"></a>
 | Pos | Count | Part 
