@@ -102,12 +102,7 @@ The web interface has two main purposes:
 
 Here are the screenshots of the 3 different web pages.
 
-### Configuration <a name="guiconfiguration"></a>
-This page is prepared for future use. Currently just the *Test Crossing Beep* button is working
-In future here the user can enable the creation of video dumps for later usage.
-[[/images/screen_page1.png|configuration]]  
-
-### Params
+### Params <a name="guiparams"></a>
 On this page you can change the tracking parameters. Until now we were able to track in all situations without changing the parameters.  
 [[/images/screen_page3.png|params]]  
 
@@ -118,10 +113,15 @@ On this page you can change the tracking parameters. Until now we were able to t
 * *Maximum Area:* Objects bigger than this area are ignored. (To avoid CPU overload there is an internal maximum that rejects frames with more than 25% change -- typically raised when eager testers wave their hand directly in front of the camera :)
 * *Maximum Motion Distance:* At the beginning you must decide how far away the algorithm may search for moving objects. The bigger this value is the faster the objects may be. If you choose big values here the error rate raises because moving parts may be joined which are not related. Once an object has been stabilized it knows for itself how it is moving. The unit is again one moving block. (16x16 pixels) 
 
-### Video
+### Video <a name="guivideo"></a>
 I will rename this page to snapshots in the next version.
 Here you can see the actual snapshot. In future you should be able to see the last 25 snapshots.
 [[/images/screen_page2.png|video]]  
+
+### Configuration <a name="guiconfiguration"></a>
+This page is prepared for future use. Currently just the *Test Crossing Beep* button is working
+In future here the user can enable the creation of video dumps for later usage.
+[[/images/screen_page1.png|configuration]]  
 
 ## Physical Construction
 ### Case
