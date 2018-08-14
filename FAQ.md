@@ -2,6 +2,7 @@
 * [How can I update to the latest version?](#latest-version)
 * [Update aborted: I get an error that local changes should be committed before update](#forced-update)
 * [The preview window hides all elements on the screen?](#kill-python)
+* [The camera does not detect any motion in my workshop](#lights)
 * [How can I stop/start the Python process?](#kill-python)
 
 
@@ -57,3 +58,9 @@ This will be mostly:
 | ------------- | ---------- |
 | yCross: 28    | yCross: 30 |
 | viewAngle: 90  | viewAngle: 270 | 
+
+# No motion detection when I am in my workshop <a name="lights"></a>
+I had this when I wanted to show the tracker in the workshop of a colleague.
+We found the reason was the neon lights he's using in his workshop. The neon lights completely stop the detection process!  
+Darkness is not really a problem. Once you passed the twilight time the camera will track all moving lights.
+In the screen and in the snapshots there will be a "DARK" or "NOISY" marker once the camera comes to it limits   
