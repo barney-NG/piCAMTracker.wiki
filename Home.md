@@ -95,7 +95,7 @@ The software is designed in modules.
 * MotionTracker: Builds objects out of the moving areas and follows them up
 * MotionWriter: Once the tracker fires a signal this module converts frames into snapshots and writes them down into the web server area.
 
-## Configuration file *config.json* <a name="configJason"></a>
+## Configuration File <a name="configJason"></a>
 The configuration file should hold all parameters which may be configured in the software. Some can be changed via the web interface and others are just there because they may be changed in future.
 
 | Name         | Default Value | Comment 
