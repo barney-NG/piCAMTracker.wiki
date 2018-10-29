@@ -1,3 +1,9 @@
+# Donate
+
+If you like this project you can donate and I can buy and test new equipment for the piCAMTracker. 
+
+[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://paypal.me/abarnitzke)
+
 # Table of Contents (Under construction...)
 * Overview
   * [Partlist](#partlist)
