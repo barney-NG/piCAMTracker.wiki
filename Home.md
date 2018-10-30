@@ -15,6 +15,7 @@ If you like this project you can donate and I can buy and test new equipment for
   * [Web Interface](#WebInterface)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
+  * [PCB Hat](https://github.com/barney-NG/piCAMTracker/wiki/PCB-Hat)
   * [Antennas](#antennas)
   * [Lenses](#lenses)
 * Electrical construction
