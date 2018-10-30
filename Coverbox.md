@@ -11,7 +11,10 @@ We had the following requirements on the construction:
 * USB disk. (small devices only)
 
 # Download STL
-You can download the STL files [here](https://drive.google.com/open?id=1W1nMM_mA74LMYuJvMZIZN7GfVP6CikVG)
+## Standard Box
+You can download the STL files here: [v01i](https://drive.google.com/open?id=1aoA4KcAYmsdffu0YnidprIt1OF-IhH_E)
+## Box prepared for Simons' Hat
+There is a special cover box which is prepared for Simons piCAMTracker Hat v2.0. Please download that version here: [xbee-v01d](https://drive.google.com/open?id=1MqxtguY-kBxRB11kxbVLxvU1CwcFBYxf)
 
 # Basic Print Settings (PLA)
 
