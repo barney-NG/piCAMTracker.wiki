@@ -9,7 +9,7 @@ The PCB is designed to fit as hat on the Raspberry Pi. It shall cover the follow
 * Power and Status LED 
 * wireless connection/switch (XBee based)
 
-## Pinout v2.0 
+## Pinout v2.0  
 [[/images/pinout-v2.0.png|Pinout]] 
 
 ## Layout v2.0 
