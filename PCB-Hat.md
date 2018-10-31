@@ -8,7 +8,11 @@ The PCB is designed to fit as hat on the Raspberry Pi. It shall cover the follow
 * Buzzer
 * Power and Status LED 
 * wireless connection/switch (XBee based)
-## Design v2.0 
+
+## Pinout v2.0 
+[[/images/pinout-v2.0.png|Pinout]] 
+
+## Layout v2.0 
 [[/images/pcb-hat-v2.0.png|PCB]] 
 
 ## Partlist v2.0
