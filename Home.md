@@ -133,6 +133,7 @@ The configuration file should hold all parameters which may be configured in the
 |serialPort| "/dev/serial0"| (internal) serial port name
 |serialConf| "9600 8N1"| (internal) serial setup
 |signalLength| 300.0| signal lenght of *turn/cut* signal in ms
+|statusLEDPort| 23| An LED on this GPIO port is switched on with application start
 |streamServer| true| (internal) unused
 |trackLifeTime| 17| number of frames a track can be alive
 |trackMaturity| 7| number of frames a track must be valid before it can raise a *turn/cut* signal
