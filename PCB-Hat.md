@@ -13,7 +13,28 @@ The PCB is designed to fit as hat on the Raspberry Pi. It shall cover the follow
 [[/images/pinout-v2.0.png|Pinout]] 
 
 ## Layout v2.0 
+The PDF: [Circuit diagram of pcb hat v2.0](https://drive.google.com/open?id=17szz62GJ1yxAps_2BAedj7ZJB9MdI-gK)
 [[/images/pcb-hat-v2.0.png|PCB]] 
+
+### Amendments from Simon on V2.0
+We had some unexpected shutdowns on some Raspberry boards with the actual design.
+
+[drill and gerber files v2.0](https://drive.google.com/open?id=1hIMkmiTf2RhH3ElXaB26WHme3B0sj4pw)
+
+I've had a look at updating the design to include the two additional capacitors, but it means some redesign of the PCB layout - which I don't currently have time for.  The easy solution is to use the existing design and simply solder the extra capacitors on.  With the capacitors in place there are no unexpected shutdowns occurring.
+
+So attached is the zip file for manufacturing.  It contains the gerber and drill files.  Also attached is the circuit diagram. Note that the circuit diagram has one small name error.  The RPi GPIO header has two pins labeled as GPIO17.  The bottom one should be GPIO27.  It makes no difference to the circuit design.
+
+If you want to get some PCBs made then you should specify 2 oz copper tracks (70 micro?) .  This ensures that the power tracks are capable of carrying up to 2A current that the RPi power supply should be rated to - although it seems to only draw around 200mA.
+
+Two 0.1uF capacitors should be soldered:
+- one between GND and EN on the D24V22F5
+- one across the collector and emitter pins of transistor Q2
+
+I have not installed R14.  This is part of the low battery voltage detection.  I've decided that it is not stable or accurate enough - so better to not have it.  The actual battery voltage can be obtained from the xbee - either by the RPi or remotely from my timing system.
+
+Cheers
+Simon
 
 ## Partlist v2.0
 |Reference      |Value
