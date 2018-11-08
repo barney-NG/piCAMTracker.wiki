@@ -58,6 +58,8 @@ Simon
 |R10            |4k7
 |R11            |10K
 |R12            |10K
+|R13            |470K
+|R14            |47K (don't use it in this version!)
 |S1             |Power switch connector
 |U1             |D24V22F (Pololu step down converter)
 |U2             |SIP 3 vertical header
