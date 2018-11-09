@@ -31,7 +31,7 @@ Two 0.1uF capacitors should be soldered:
 - one between GND and EN on the D24V22F5
 - one across the collector and emitter pins of transistor Q2
 
-I have not installed R14.  This is part of the low battery voltage detection.  I've decided that it is not stable or accurate enough - so better to not have it.  The actual battery voltage can be obtained from the xbee - either by the RPi or remotely from my timing system.
+I have not installed R2.  This is part of the low battery voltage detection.  I've decided that it is not stable or accurate enough - so better to not have it.  The actual battery voltage can be obtained from the xbee - either by the RPi or remotely from my timing system.
 
 Cheers
 Simon
