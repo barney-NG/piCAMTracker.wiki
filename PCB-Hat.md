@@ -47,7 +47,7 @@ Simon
 |Q2             |BC548 or similar NPN
 |Q3             |BC548 or similar NPN
 |R1             |100k
-|R2             |47k
+|R2             |47k (don't use it in this version!)
 |R3             |330R
 |R4             |4k7
 |R5             |330R
@@ -59,7 +59,7 @@ Simon
 |R11            |10K
 |R12            |10K
 |R13            |470K
-|R14            |47K (don't use it in this version!)
+|R14            |47K
 |S1             |Power switch connector
 |U1             |D24V22F (Pololu step down converter)
 |U2             |SIP 3 vertical header
