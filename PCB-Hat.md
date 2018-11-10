@@ -17,9 +17,8 @@ The PDF: [Circuit diagram of pcb hat v2.0](https://drive.google.com/open?id=17sz
 [[/images/pcb-hat-v2.0.png|PCB]] 
 
 ### Amendments from Simon on V2.0
-We had some unexpected shutdowns on some Raspberry boards with the actual design.
-
-[drill and gerber files v2.0](https://drive.google.com/open?id=1hIMkmiTf2RhH3ElXaB26WHme3B0sj4pw)
+We had some unexpected shutdowns on some Raspberry boards with the actual design.  
+(see section [Gerber/Design Files](#gerber))
 
 I've had a look at updating the design to include the two additional capacitors, but it means some redesign of the PCB layout - which I don't currently have time for.  The easy solution is to use the existing design and simply solder the extra capacitors on.  With the capacitors in place there are no unexpected shutdowns occurring.
 
@@ -71,5 +70,5 @@ Simon
 |U8             |Status LED
 |U9             |Piezo buzzer
 
-# Gerber / Design Files
-Pls. wait one week
+# Gerber / Design Files <a name="gerber"></a>
+[drill and gerber files v2.0](https://drive.google.com/open?id=1hIMkmiTf2RhH3ElXaB26WHme3B0sj4pw)
