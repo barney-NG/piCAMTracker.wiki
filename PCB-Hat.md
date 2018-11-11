@@ -39,14 +39,14 @@ Simon
 |Reference      |Value
 |---------------|---------------------------------------------------------------
 |B1             |Battery connector
-|C1             |330uF (not on prototype PCB but is required - mount on back of PCB direct to xbee pins)
+|C1             |330uF
 |C2             |4.7uF
-|D1             |1N5401 (not on prototype)
+|D1             |1N5401
 |Q1             |BC548 or similar NPN
 |Q2             |BC548 or similar NPN
 |Q3             |BC548 or similar NPN
 |R1             |100k
-|R2             |47k (don't use it in this version!)
+|R2             |47k (please don't use it in this version!)
 |R3             |330R
 |R4             |4k7
 |R5             |330R
@@ -62,7 +62,7 @@ Simon
 |S1             |Power switch connector
 |U1             |D24V22F (Pololu step down converter)
 |U2             |SIP 3 vertical header
-|U3             |XBEE
+|U3             |XBEE (XB24CZ7SIT-004)
 |U4             |SIP7 right angle header
 |U5             |Assoc LED
 |U6             |RPi GPIO
