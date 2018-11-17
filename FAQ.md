@@ -15,6 +15,7 @@ _Right-Click_ on the _Python_ process and choose 'Kill' to stop the process. The
 If you are unsure please take a look at the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) page.
 ### With MobaXterm or Putty via network
 If the Raspberry is connected to your network (WiFi or LAN) you can use a ssh client. ([MobaXterm](https://mobaxterm.mobatek.net/download.html) or [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)) Connect to the IP of the Raspberry and open an ssh session with user _pi_ and password _Olav01_ (if you did't change that default password)  
+There is a quite a good (and short) description on [raspberrypi.org](https://www.raspberrypi.org/documentation/remote-access/ssh/windows.md)  
 Once you are connected to the Raspberry you should type:
 ```bash
 killall python
