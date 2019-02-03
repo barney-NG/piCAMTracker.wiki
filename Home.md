@@ -107,7 +107,7 @@ The configuration file should hold all parameters which may be configured in the
 
 | Name         | Default Value | Comment 
 |--------------|---|--------------
-|baseB| "(none|left|right)"| left/right: only planes from the right/left site are detected 
+|baseB| "(none\|left\|right)"| left\/right: only planes from the right/left site are detected 
 |cmdFIFO| "path"| (internal) pointer to web interface
 |debug| false| currently disabled
 |debugInputPort| 2| a switch connected to GPIO2 enables debugging
