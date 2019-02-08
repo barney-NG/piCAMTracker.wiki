@@ -31,7 +31,7 @@ If you like this project you can donate and I can buy and test new equipment for
   * Modules
 
 # Overview
-Once the camera detects a crossing object a 200ms positive signal is emitted on GPIO 19. (greenLED in the config file)
+Once the camera detects a crossing object a 200ms positive signal is emitted on GPIO 17. (greenLED in the config file)
 
 
 ## Partlist-Raspberry <a name="partlist"></a>
@@ -50,11 +50,11 @@ Once the camera detects a crossing object a 200ms positive signal is emitted on 
 | Pos | Count | Part 
 |---|---|--------------------------------
 | 1 | 3 | Panasonic NCR18650B 3400mAh (or similar) 
-| 2 | 1 | StepDown Converter 5V, 2.5A 
+| 2 | 1 | StepDown Converter 5V, 2.5A [Pololu 5V converter](https://www.pololu.com/product/2850)
 | 3 | 1 | Power On/Off switch 
 | 4 |  | plugs, screws, nuts
 
-We are working on a device which has a power and a wireless low latency switch device intergrated. (Stay tuned)
+We are working on a device which has a power and a wireless low latency switch device integrated. (contact Simon Watts pls)
   
 
 ## Raspberry-Pi <a name="raspberrypi"></a>
