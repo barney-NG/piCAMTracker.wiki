@@ -67,7 +67,7 @@ The Software is running on the Pi 2 but the parameters (resolution, f/s) have to
 If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 #### Creating the SD card
-First you need to download the zipped image from [here](https://drive.google.com/file/d/1fq3jb0tYNVIxhNmgaASyJYLsajSUOv0g/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+First you need to download the v0.5 as zipped image from [here](https://drive.google.com/open?id=1YKYWkky7y1BtXPJpppgeQY64lvDlAa4B). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 #### Set the WiFi Country and connect to your WiFi router
 If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
