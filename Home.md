@@ -37,7 +37,7 @@ Once the camera detects a crossing object a 200ms positive signal is emitted on 
 ## Partlist-Raspberry <a name="partlist"></a>
 | Pos | Count | Part 
 |---|---|--------------------------------
-| 1 | 1 | Raspberry Pi 3 B (or B+)
+| 1 | 1 | Raspberry Pi 4 B 1GB or more (or 3 or 3 B+)
 | 2 | 1 | Cooling Kit (passive) 
 | 3 | 1 | PiCamera (See [Camera](#camera) Section) 
 | 4 | 1 | micro SDHC card (U1 10MB/s)
