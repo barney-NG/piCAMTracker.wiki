@@ -60,8 +60,8 @@ We are working on a device which has a power and a wireless low latency switch d
 ## Raspberry-Pi <a name="raspberrypi"></a>
 You need a Raspberry [Pi 4 Module B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) (The 1GB version will do.)
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
-For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply.  
-The Software is running on the [Pi 3 Module B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and even on the Pi 3 Module 3. You have to make sure you are using at least the v0.6 image on this nodes.
+For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply. You cannot reuse the external power from your Pi 3 and you also need to buy a Micro HDMI to HDMI adapter. 
+The Software is still running on the [Pi 3 Module B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and even on the Pi 3 Module 3. You have to make sure you are using at least the v0.6 image on this nodes.
 
 
 ### Howto Setup the Raspberry <a name="setup"></a>
