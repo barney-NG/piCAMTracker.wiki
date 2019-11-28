@@ -58,16 +58,17 @@ We are working on a device which has a power and a wireless low latency switch d
   
 
 ## Raspberry-Pi <a name="raspberrypi"></a>
-You need a Raspberry [Pi 3 Module B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+You need a Raspberry [Pi 4 Module B](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/)
 If you don't need a long range WiFi connection you can use the Pi right out of the box.  
 For debugging reasons you may need a HDMI monitor and an USB keyboard at home. If you plan to use the appliance _as-is_ you just need the camera and an external power supply.  
-The Software is running on the Pi 2 but the parameters (resolution, f/s) have to be adapted for a stable run. 
+The Software is running on the [Pi 3 Module B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) and even on the Pi 3 Module 3. You have to make sure you are using at least the v0.6 image on this nodes.
+
 
 ### Howto Setup the Raspberry <a name="setup"></a>
 If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 #### Creating the SD card
-First you need to download the v0.5 as zipped image from [here](https://drive.google.com/open?id=1YKYWkky7y1BtXPJpppgeQY64lvDlAa4B). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+First you need to download the v0.6 as zipped image from [here](https://drive.google.com/open?id=1cBqNRBz5Sk2BXvCXzRsDkvuWkLvD_kb-). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 #### Set the WiFi Country and connect to your WiFi router
 If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
