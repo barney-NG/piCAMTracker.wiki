@@ -68,7 +68,7 @@ The Software is still running on the [Pi 3 Module B+](https://www.raspberrypi.or
 If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 #### Creating the SD card
-First you need to download the v0.6 as zipped image from [here](https://drive.google.com/open?id=1cBqNRBz5Sk2BXvCXzRsDkvuWkLvD_kb-). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+First you need to download the v0.6.1 as zipped image from [here](https://drive.google.com/open?id=1Fpi_nui99XPRcQTTdyLTA8iIdPftlG3G). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 #### Set the WiFi Country and connect to your WiFi router
 If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
