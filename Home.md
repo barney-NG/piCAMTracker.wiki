@@ -13,6 +13,7 @@ If you like this project you can donate and I can buy and test new equipment for
   * [Tracking Software](#TrackingSoftware)
   * [Configuration File](#configJason)
   * [Web Interface](#WebInterface)
+  * [Wifi Hotspot](#HotSpot)
 * Physical construction
   * [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Coverbox)
   * [PCB Hat](https://github.com/barney-NG/piCAMTracker/wiki/PCB-Hat)
@@ -68,7 +69,7 @@ The Software is still running on the [Pi 3 Module B+](https://www.raspberrypi.or
 If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 #### Creating the SD card
-First you need to download the v0.6.1 as zipped image from [here](https://drive.google.com/open?id=1Fpi_nui99XPRcQTTdyLTA8iIdPftlG3G). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+First you need to download the v0.6.2 as zipped image from [here](https://drive.google.com/open?id=1E4yqIbiqcDQ0TDi-UMaiOwQmygAPVL0O). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 #### Set the WiFi Country and connect to your WiFi router
 If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
@@ -76,6 +77,7 @@ Because I build the image here in Germany the WiFi area needs to be adapted.
 The most easiest way to do this is via the graphical interface of the Raspberry.
 Connect the HDMI monitor, the USB mouse and an USB keyboard to the Raspberry and power it on.
 Then follow the instructions given in the [Getting Started](https://projects.raspberrypi.org/en/projects/raspberry-pi-getting-started/6) section of the Raspberry help pages.
+**Attention**: If you have enabled the Wifi hotspot (see [hotspot](#HotSpot) section) you have to disable it on your device before you can change the Wifi settings.
 
 ### Set the Keyboard
 Because I build the image here in Germany the Keyboard needs to be adapted too. (It is a nice lesson to guess where all the characters are hidden on the German keyboard :)
@@ -176,6 +178,40 @@ Here you can see the actual snapshot. In future you should be able to see the la
 This page is prepared for future use. Currently just the *Test Crossing Beep* button is working
 In future here the user can enable the creation of video dumps for later usage.
 [[/images/screen_page1.png|configuration]]  
+
+### WiFi Hotspot <a name="HotSpot"></a>
+If you want to connect to the web interface outdoors it is the most convenient approach that each Tracker creates its own hotspot. The Tracker is prepared to run the hotspot in parallel to a configured wifi connection.
+#### Setup/Enable the hotspot
+1. open terminal. (klick the terminal symbol on the right pane)
+1. edit the config.json file
+```
+geany piCAMTracker/config.json
+```
+1. change the line _"accessPoint": false,_ to _"accessPoint": true,_
+1. change the line _"ssid": "NO",_ to _"ssid": "LEFT",_ or _"ssid": "RIGHT",_ or whatever name is convenient for you. (must have more than 2 characters)
+1. save the file. (File->Save)
+1. quit editor. (File->Quit)
+1. reboot the device with:
+```
+sudo reboot
+``` 
+now the new network name should be visible in your network list.
+Be aware that your existing Wifi connection still works as expected but you are not able to scan for new connections with wifi symbol in the right panel. (lxpanel: dhcpcd-ui)  
+
+#### Disable the hotspot
+You need to connect to your device with keyboard and screen.
+1. open terminal. (klick the terminal symbol on the right pane)
+1. edit the config.json file
+```
+geany piCAMTracker/config.json
+```
+1. change the line _"accessPoint": true,_ to _"accessPoint": false,_
+1. save the file. (File->Save)
+1. quit editor. (File->Quit)
+1. reboot the device with:
+```
+sudo reboot
+``` 
 
 ## Physical Construction
 ### Case
