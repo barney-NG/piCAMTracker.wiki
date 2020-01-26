@@ -196,7 +196,14 @@ geany piCAMTracker/config.json
 sudo reboot
 ``` 
 now the new network name should be visible in your network list.
-Be aware that your existing Wifi connection still works as expected but you are not able to scan for new connections with wifi symbol in the right panel. (lxpanel: dhcpcd-ui)  
+The preconfigured password is: _Olav0101_
+Be aware that your existing Wifi connection still works as expected but you are not able to scan for new connections with wifi symbol in the right panel. (lxpanel: dhcpcd-ui)
+
+You can print and stick the qrcode to your camera. Here are the ones for _LEFT_ and _RIGHT_.
+
+LEFT: [[/images/LEFT-qrcode.png|LEFT]] RIGHT: [[/images/RIGHT-qrcode.png|RIGHT]] 
+
+You can generate your own code on [qifi.org](https://qifi.org/) for example.
 
 #### Disable the hotspot
 You need to connect to your device with keyboard and screen.
