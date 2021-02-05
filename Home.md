@@ -114,6 +114,8 @@ The configuration file should hold all parameters which may be configured in the
 |cmdFIFO| "path"| (internal) pointer to web interface
 |debug| false| currently disabled
 |debugInputPort| 2| a switch connected to GPIO2 enables debugging
+|exposure| 0| exposure correction use -10..0 running against the sun and 0..10 if you have difficulties with a dark backround
+|fastMode| false| enables the camera to run as fast as possible (V1: 640x480@90fps, V2: 640x480l120fps)
 |greenLEDPort| 17| the GPIO port for the *"turn"* signal
 |ledActiveLow| false| if you need the signal active low set this value to true
 |maxArea| 5000| objects bigger this area are ignored
@@ -168,9 +170,10 @@ On this page you can change the tracking parameters. Until now we were able to t
 * *Maximum Area:* Objects bigger than this area are ignored. (To avoid CPU overload there is an internal maximum that rejects frames with more than 25% change -- typically raised when eager testers wave their hand directly in front of the camera :)
 * *Maximum Motion Distance:* At the beginning you must decide how far away the algorithm may search for moving objects. The bigger this value is the faster the objects may be. If you choose big values here the error rate raises because moving parts may be joined which are not related. Once an object has been stabilized it knows for itself how it is moving. The unit is again one moving block. (16x16 pixels) 
 * *Detection Maturity:* This is the number of positives an object must have before it is mature enough to raise a turn signal. If there are very fast objects to be recognized this number needs to be lower. Higher numbers may ensure better detection results. The absolute minimum is 4 and the absolute maximum should be less than the crossing value.   
+* *Object Extension:* When objects are nearby crossing the camera sees more and more details. This option enables the tracker to collect different neighbored objects into one bigger object. Doing this it observes an extended rectangle around each detected object. The amount of the extension is given in this parameter.
+* *Exposure Compensation:* When you are running against the sun, giving this parameter a negative value may enable the camera to detect objects even if they are directly in front of the sun the whole picture becomes darker. Giving this parameter a posive value enlightens the shadows in the picture. So it may be possible to detect objects in areas where you have a dark background and the camera has difficulties to detect dark undersides. Atention: This option can not be used if there is not enough light available! (The frame rate will become smaller -- the camera cannot produce light for you)  
 
-### Video <a name="guivideo"></a>
-I will rename this page to snapshots in the next version.
+### Snapshots <a name="guivideo"></a>
 Here you can see the actual snapshot. In future you should be able to see the last 25 snapshots.
 [[/images/screen_page2.png|video]]  
 
