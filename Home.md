@@ -69,7 +69,7 @@ The Software is still running on the [Pi 3 Module B+](https://www.raspberrypi.or
 If you want to know what the Raspberry is I recommend to peek a little bit in the Raspberry [help pages](https://www.raspberrypi.org/help/)
 
 #### Creating the SD card
-First you need to download the v0.6.4 as zipped image from [here](https://drive.google.com/file/d/1xuHntIMFQ1BPVGnHj9Ad_DN_oLKLxGlQ/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
+First you need to download the v0.7.1 as zipped image from [here](https://drive.google.com/file/d/1yGv1e2WhfLpvkmNaKgaGtbny8oViM-Pk/view?usp=sharing). Then follow up the instructions given in the [Installation Guide](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
 #### Set the WiFi Country and connect to your WiFi router
 If you don't plan to use the [Web Interface](#WebInterface) you don't need to setup anything special.
@@ -111,44 +111,43 @@ The configuration file should hold all parameters which may be configured in the
 | Name         | Default Value | Comment 
 |--------------|---|--------------
 |baseB| "(none\|left\|right)"| left\/right: only planes from the right/left site are detected 
-|cmdFIFO| "path"| (internal) pointer to web interface
-|debug| false| currently disabled
-|debugInputPort| 2| a switch connected to GPIO2 enables debugging
-|exposure| 0| exposure correction use -10..0 running against the sun and 0..10 if you have difficulties with a dark backround
-|fastMode| false| enables the camera to run as fast as possible (V1: 640x480@90fps, V2: 640x480l120fps)
-|greenLEDPort| 17| the GPIO port for the *"turn"* signal
-|ledActiveLow| false| if you need the signal active low set this value to true
-|maxArea| 5000| objects bigger this area are ignored
-|maxDist| 6| number of blocks an object may move from one frame to another
-|maxSnapshots| 100| number of snapshots stored on file system
-|maxTracks| 16| (internal) maximal number of tracked objects
-|minArea| 1| objects smaller that this are ignored
-|minCosDelta| 0.5| (internal) objects are allowed to differ in angle+/- 60° 
-|minDist| 0| objects must advance a least this number of blocks
-|offsetX| 0| (internal) x offset of the debug window
-|offsetY| 0| (internal) y offset of the debug window
-|preview| true| (internal) enable preview
-|previewH| 480| (internal) height of preview window
-|previewR| 0| (internal) unused
-|previewW| 640| (internal) width of preview
-|previewX| 50| (internal) x offset of preview 
-|previewY| 80| (internal) y offset of preview
-|quitAppByGPIO| false| (internal) unused
-|redLEDPort| 27| GPIO port of *"cut"* signal
-|sadThreshold| 0| minimum absolute difference of a block between two frames
-|serialPort| "/dev/serial0"| (internal) serial port name
-|serialConf| "9600 8N1"| (internal) serial setup
-|signalLength| 300.0| signal lenght of *turn/cut* signal in ms
-|statusLEDPort| 23| An LED on this GPIO port is switched on with application start
-|streamServer| true| (internal) unused
-|trackLifeTime| 17| number of frames a track can be alive
-|trackMaturity| 7| number of frames a track must be valid before it can raise a *turn/cut* signal
-|vMax| 200| objects faste than this are ignored
-|vMin| 2| objects slower than this are ignored
-|videoLength| 5| (internal) length of circular video stream
-|viewAngle| 270| camera position
-|xCross| -1| generate turn signal at this x position
-|yCross| 30| generate turn signal at this y position
+|cmdFIFO| "path" | (internal) pointer to web interface
+|debug| false | currently disabled
+|debugInputPort| 2 | a switch connected to GPIO2 enables debugging
+|exposure| 0 | exposure correction use -10..0 running against the sun and 0..10 if you have difficulties with a dark backround
+|fastMode| false | enables the camera to run as fast as possible (V1: 640x480@90fps, V2: 928x704@90fps)
+|greenLEDPort| 17 | the GPIO port for the *"turn"* signal
+|ledActiveLow| false | if you need the signal active low set this value to true
+|maxArea| 5000 | objects bigger this area are ignored
+|maxDist| 6 | number of blocks an object may move from one frame to another
+|maxSnapshots| 100 | number of snapshots stored on file system
+|maxTracks| 16 | (internal) maximal number of tracked objects
+|minArea| 1 | objects smaller that this are ignored
+|minCosDelta| 0.5 | (internal) objects are allowed to differ in angle+/- 60° 
+|minDist| 0 | objects must advance a least this number of blocks
+|offsetX| 0 | (internal) x offset of the debug window
+|offsetY| 0 | (internal) y offset of the debug window
+|preview| true | (internal) enable preview
+|previewH| 480 | (internal) height of preview window
+|previewR| 0 | (internal) unused
+|previewW| 640 | (internal) width of preview
+|previewX| 50 | (internal) x offset of preview 
+|previewY| 80 | (internal) y offset of preview
+|quitAppByGPIO| false | (internal) unused
+|redLEDPort| 27 | GPIO port of *"cut"* signal
+|sadThreshold| 180 | minimum absolute difference of a block between two frames
+|serialPort| "/dev/serial0" | (internal) serial port name
+|serialConf| "9600 8N1" | (internal) serial setup
+|signalLength| 300.0 | signal lenght of *turn/cut* signal in ms
+|statusLEDPort| 23 | An LED on this GPIO port is switched on with application start
+|trackLifeTime| 5 | number of frames a track can be alive
+|trackMaturity| 5 | number of frames a track must be valid before it can raise a *turn/cut* signal
+|vMax| 15 | objects faste than this are ignored
+|vMin| 1 | objects slower than this are ignored
+|videoLength| 30 | length of video (stay below 60 -- otherwise memory will be exhausted)
+|viewAngle| 270 | camera position (0, 90, 180, 270)
+|xCross| -1 | generate turn signal at this x position
+|yCross| 30 | generate turn signal at this y position
 
 
 ## Web-Interface <a name="WebInterface"></a>
@@ -165,13 +164,14 @@ On this page you can change the tracking parameters. Until now we were able to t
 
 * *Minimum Speed:* [Moving blocks](https://en.wikipedia.org/wiki/Macroblock) with less than this value are are ignored. Raising this value may help removing small moving areas. (Next step is to test if we can omit moving waves by changing this value)
 * *Maximum Speed:* [Moving blocks](https://en.wikipedia.org/wiki/Macroblock) with more than this value are are ignored. Very fast moving areas may be blocked out like low crossing bees and bugs.
-* *Noise Level:* How much difference [SAD](https://en.wikipedia.org/wiki/Sum_of_absolute_differences) between two frames is ignored. Default 0: Use all information. This value is working on input side. The higher the value the less information is left for evaluation. I used this parameter in the beginning but it removes too much information if raised.
+* *Noise Level:* How much difference [SAD](https://en.wikipedia.org/wiki/Sum_of_absolute_differences) between two frames. Default 180: Use all information. This value is working on input side. Lower values give more sensitivity. Higher values reduce noise.
 * *Minimum Area:* Objects with less this area will be ignored. The unit is a [moving block](https://en.wikipedia.org/wiki/Macroblock) 16x16 pixels. A [moving block](https://en.wikipedia.org/wiki/Macroblock) is an object with a couple of properties generated by GPU of the Raspberry Pi.
 * *Maximum Area:* Objects bigger than this area are ignored. (To avoid CPU overload there is an internal maximum that rejects frames with more than 25% change -- typically raised when eager testers wave their hand directly in front of the camera :)
 * *Maximum Motion Distance:* At the beginning you must decide how far away the algorithm may search for moving objects. The bigger this value is the faster the objects may be. If you choose big values here the error rate raises because moving parts may be joined which are not related. Once an object has been stabilized it knows for itself how it is moving. The unit is again one moving block. (16x16 pixels) 
 * *Detection Maturity:* This is the number of positives an object must have before it is mature enough to raise a turn signal. If there are very fast objects to be recognized this number needs to be lower. Higher numbers may ensure better detection results. The absolute minimum is 4 and the absolute maximum should be less than the crossing value.   
 * *Object Extension:* When objects are nearby crossing the camera sees more and more details. This option enables the tracker to collect different neighbored objects into one bigger object. Doing this it observes an extended rectangle around each detected object. The amount of the extension is given in this parameter.
 * *Exposure Compensation:* When you are running against the sun, giving this parameter a negative value may enable the camera to detect objects even if they are directly in front of the sun the whole picture becomes darker. Giving this parameter a posive value enlightens the shadows in the picture. So it may be possible to detect objects in areas where you have a dark background and the camera has difficulties to detect dark undersides. Atention: This option can not be used if there is not enough light available! (The frame rate will become smaller -- the camera cannot produce light for you)  
+* *fast Mode:* fast mode tries to get as much frames per second out of the camera as possible. If set in `config.json` the camera starts in fast mode by default. If not set in `config.json` it is possible to switch to fast mode via the web interface.
 
 ### Snapshots <a name="guivideo"></a>
 Here you can see the actual snapshot. In future you should be able to see the last 25 snapshots.
@@ -230,8 +230,8 @@ see [Case](https://github.com/barney-NG/piCAMTracker/wiki/Coverbox) (Printed Cov
 ### Antennas <a name="antennas"></a>
 There are two openings for antennas in the cover. One for the wireless switch and the other for an external WiFi antenna.
 Currently you cannot connect an USB WiFi interface because the cover is too small :-/
-I replaced the internal antenna following [this](https://www.dorkbotpdx.org/blog/wramsdell/external_antenna_modifications_for_the_raspberry_pi_3) description.
-50 meters is no problem with a 5dBi antenna now.
+I am using a Rpi4 with pre-installed UF-L plug. [reference](https://geeks-r-us.de/produkt/raspberry-pi-4-mit-u-fl-buchse/) (German).
+50 meters is no problem with a 5dBi antenna.
 
 ### Lenses <a name="lenses"></a>
 The opening of the cover has a diameter of 46mm. All standard UV filters should fit.
